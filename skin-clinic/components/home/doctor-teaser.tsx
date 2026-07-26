@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { GraduationCap, Award, Users, ArrowUpRight, Quote } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { DOCTOR } from "@/data/doctor";
+import Image from "next/image";
 
 export function DoctorTeaser() {
   return (
@@ -17,18 +18,41 @@ export function DoctorTeaser() {
             transition={{ duration: 0.7 }}
             className="relative"
           >
-            <div className="relative aspect-[4/5] rounded-[2rem] bg-gradient-clinic overflow-hidden shadow-[var(--shadow-lifted)]">
-              <div className="absolute inset-0 bg-clarity-grid opacity-20" />
-              <div className="absolute -right-10 -top-10 h-56 w-56 rounded-full bg-white/10 blur-3xl" />
-              <div className="relative flex h-full flex-col items-center justify-center text-center px-10">
-                <div className="flex h-28 w-28 items-center justify-center rounded-full bg-white/15 backdrop-blur-sm border border-white/30 font-display text-4xl font-bold text-white">
-                  AP
-                </div>
-                <h3 className="mt-6 font-display text-2xl font-semibold text-white">{DOCTOR.name}</h3>
-                <p className="mt-1 text-white/75 text-sm">{DOCTOR.credentials}</p>
-                <p className="mt-4 text-white/60 text-xs uppercase tracking-wider">{DOCTOR.title}</p>
-              </div>
-            </div>
+            <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] shadow-[var(--shadow-lifted)]">
+
+  <Image
+    src="/images/dr.png"
+    alt="Dr. Anand Patil"
+    fill
+    priority
+    className="object-cover object-top"
+  />
+
+  {/* Overlay */}
+  <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/25 to-transparent" />
+
+  {/* Doctor Details */}
+  <div className="absolute bottom-0 left-0 right-0 p-8">
+
+    <div className="inline-flex rounded-full bg-white/15 backdrop-blur-md px-4 py-1 text-xs font-semibold uppercase tracking-wide text-white mb-4">
+      Consultant Dermatologist
+    </div>
+
+    <h3 className="font-display text-3xl font-bold text-white">
+      {DOCTOR.name}
+    </h3>
+
+    <p className="mt-2 text-white/90">
+      {DOCTOR.credentials}
+    </p>
+
+    <p className="mt-2 text-sm uppercase tracking-wider text-cyan-200">
+      {DOCTOR.title}
+    </p>
+
+  </div>
+
+</div>
             <div className="absolute -bottom-6 -right-6 rounded-2xl bg-white p-5 shadow-[var(--shadow-lifted)] border border-slate-100 max-w-[240px] hidden sm:block">
               <Quote className="h-5 w-5 text-[var(--color-accent)]" />
               <p className="mt-2 text-xs text-[var(--color-muted)] italic leading-relaxed">
