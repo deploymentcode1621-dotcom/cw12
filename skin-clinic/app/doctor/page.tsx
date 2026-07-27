@@ -6,6 +6,7 @@ import { JsonLd } from "@/components/ui/json-ld";
 import { getBreadcrumbSchema, getPhysicianSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
 import { DOCTOR } from "@/data/doctor";
+import Image from "next/image";
 
 export const metadata = buildMetadata({
   title: "About Dr. Anand Patil | Dermatologist in Latur",
@@ -27,16 +28,44 @@ export default function DoctorPage() {
       <section className="py-24 sm:py-28">
         <div className="mx-auto max-w-7xl px-6 grid lg:grid-cols-[0.85fr_1.15fr] gap-16">
           <div className="lg:sticky lg:top-28 self-start">
-            <div className="relative aspect-[4/5] rounded-[2rem] bg-gradient-clinic overflow-hidden shadow-[var(--shadow-lifted)]">
-              <div className="absolute inset-0 bg-clarity-grid opacity-20" />
-              <div className="relative flex h-full flex-col items-center justify-center text-center px-10">
-                <div className="flex h-28 w-28 items-center justify-center rounded-full bg-white/15 backdrop-blur-sm border border-white/30 font-display text-4xl font-bold text-white">
-                  AP
-                </div>
-                <h2 className="mt-6 font-display text-2xl font-semibold text-white">{DOCTOR.name}</h2>
-                <p className="mt-2 text-white/75 text-sm">{DOCTOR.credentials}</p>
-              </div>
-            </div>
+            <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] shadow-[var(--shadow-lifted)]">
+
+  <Image
+    src="/images/dr.png"
+    alt="Dr. Anand Patil"
+    fill
+    priority
+    className="object-cover object-top"
+  />
+
+  {/* Premium Overlay */}
+  <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/20 to-transparent" />
+
+  {/* Experience Badge */}
+  <div className="absolute top-6 left-6 rounded-full bg-white/15 backdrop-blur-md border border-white/20 px-4 py-2">
+    <p className="text-xs font-semibold tracking-widest uppercase text-white">
+      24+ Years Experience
+    </p>
+  </div>
+
+  {/* Doctor Details */}
+  <div className="absolute bottom-0 left-0 right-0 p-8">
+
+    <h2 className="font-display text-3xl font-bold text-white">
+      {DOCTOR.name}
+    </h2>
+
+    <p className="mt-2 text-base text-white/90">
+      {DOCTOR.credentials}
+    </p>
+
+    <p className="mt-3 text-sm uppercase tracking-[0.15em] text-cyan-200">
+      {DOCTOR.title}
+    </p>
+
+  </div>
+
+</div>
 
             <div className="mt-6 rounded-2xl border border-slate-100 p-6">
               <h3 className="font-display font-semibold text-[var(--color-ink)] mb-4">Memberships</h3>
