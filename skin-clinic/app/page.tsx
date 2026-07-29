@@ -29,7 +29,7 @@ export default function HomePage() {
     <>
       <JsonLd data={getFAQSchema(GENERAL_FAQS)} />
       <Hero />
-      <StatsCounter />
+     
       <TrustMarquee />
       <WhyChooseUs />
       <TreatmentsShowcase />

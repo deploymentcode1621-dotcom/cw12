@@ -3,6 +3,7 @@ import { Outfit, Inter } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
+import { CallFloat } from "@/components/layout/CallFloat";
 import { WhatsAppFloat } from "@/components/layout/whatsapp-float";
 import { JsonLd } from "@/components/ui/json-ld";
 import { getMedicalClinicSchema, getLocalBusinessSchema } from "@/lib/schema";
@@ -64,6 +65,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         <main>{children}</main>
         <Footer />
+        <CallFloat />
         <WhatsAppFloat />
       </body>
     </html>
