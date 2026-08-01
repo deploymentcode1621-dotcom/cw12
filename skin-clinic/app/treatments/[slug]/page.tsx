@@ -12,6 +12,7 @@ import { getBreadcrumbSchema, getFAQSchema, getMedicalProcedureSchema } from "@/
 import { buildMetadata } from "@/lib/seo";
 import { SITE_CONFIG } from "@/data/site-config";
 import { getIcon } from "@/lib/icons";
+import Image from "next/image";
 
 export async function generateStaticParams() {
   return TREATMENTS.map((t) => ({ slug: t.slug }));
@@ -97,7 +98,16 @@ export default async function TreatmentDetailPage({ params }: { params: Promise<
               </div>
             </div>
 
-            <TreatmentVisual icon={treatment.icon} category={treatment.category} className="hidden lg:flex aspect-square rounded-[2rem]" iconClassName="h-20 w-20" />
+             <div className="hidden lg:block relative aspect-square overflow-hidden rounded-[2rem]">
+   <Image
+    src={`/images/treatments/${treatment.slug}.jpg`}
+    alt={treatment.name}
+    fill
+    className="object-cover transition-transform duration-700 group-hover:scale-110"
+  />
+  <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
+</div>
+
           </div>
         </div>
       </section>

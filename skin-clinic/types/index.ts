@@ -1,23 +1,48 @@
+export const TREATMENT_CATEGORIES = [
+  "Medical Dermatology",
+  "Cosmetic Dermatology",
+  "Hair Treatments",
+  "Laser Treatments",
+  "Procedures & Surgeries",
+] as const;
+
+export type TreatmentCategory =
+  (typeof TREATMENT_CATEGORIES)[number];
+
 export interface Treatment {
   slug: string;
   name: string;
   shortName: string;
-  category: "Medical Dermatology" | "Cosmetic Dermatology" | "Hair & Scalp" | "Laser & Surgery";
+  category: TreatmentCategory;
+
   tagline: string;
   heroImage: string;
-  icon: string; // lucide icon name
+  icon: string;
+
   overview: string;
+
   symptoms: string[];
   causes: string[];
-  process: { step: string; title: string; description: string }[];
+
+  process: {
+    step: string;
+    title: string;
+    description: string;
+  }[];
+
   benefits: string[];
-  faqs: { question: string; answer: string }[];
+
+  faqs: {
+    question: string;
+    answer: string;
+  }[];
+
   duration: string;
   sessions: string;
   downtime: string;
+
   featured?: boolean;
 }
-
 export interface Testimonial {
   id: string;
   name: string;

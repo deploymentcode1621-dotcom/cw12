@@ -2,557 +2,1789 @@ import { Treatment } from "@/types";
 
 export const TREATMENTS: Treatment[] = [
   {
-    slug: "acne-treatment",
-    name: "Acne & Acne Scar Treatment",
-    shortName: "Acne Treatment",
-    category: "Medical Dermatology",
-    tagline: "Clear breakouts at the root, not just the surface",
-    heroImage: "/images/treatments/acne.jpg",
-    icon: "Sparkles",
-    overview:
-      "Persistent acne is a medical condition, not a hygiene problem. Dr. Anand Patil combines oral and topical medication, comedone extraction, and in-clinic procedures to control active breakouts and reduce the scarring they leave behind, with a plan tailored to your skin type and severity grade.",
-    symptoms: ["Recurring whiteheads, blackheads and papules", "Painful, deep cystic nodules on the jawline or back", "Oily skin with enlarged, visible pores", "Dark marks or pitted scars after breakouts heal"],
-    causes: ["Excess sebum production triggered by hormones", "Clogged pores from dead skin buildup", "P. acnes bacterial overgrowth", "PCOS, stress or certain medications"],
-    process: [
-      { step: "01", title: "Skin Grading", description: "Dr. Patil examines your skin under magnification to grade acne severity and identify the trigger." },
-      { step: "02", title: "Personalised Plan", description: "A combination of topical retinoids, oral therapy and lifestyle guidance is prescribed." },
-      { step: "03", title: "In-Clinic Procedures", description: "Chemical peels, comedone extraction or laser sessions are added for faster, deeper control." },
-      { step: "04", title: "Scar Correction", description: "Once active acne is controlled, MNRF, subcision or laser resurfacing is used to smoothen residual scars." },
-    ],
-    benefits: ["Visible reduction in active breakouts within 4-6 weeks", "Lower risk of permanent scarring", "Improved skin texture and tone", "Long-term maintenance plan to prevent relapse"],
-    faqs: [
-      { question: "How soon will I see results?", answer: "Most patients notice fewer active breakouts within 4-6 weeks, while scar treatments need 3-6 sessions spaced a month apart." },
-      { question: "Is acne treatment painful?", answer: "Topical and oral therapy are painless. In-clinic procedures like peels or MNRF use numbing cream, so discomfort is minimal." },
-      { question: "Will acne come back after treatment?", answer: "Acne can recur if the underlying trigger (hormonal, genetic) isn't managed, which is why Dr. Patil builds a maintenance protocol into every plan." },
-    ],
-    duration: "30-45 minutes per session",
-    sessions: "4-8 sessions (case dependent)",
-    downtime: "None to minimal",
-    featured: true,
-  },
+  slug: "acne-treatment",
+  name: "Acne Treatment",
+  shortName: "Acne",
+  category: "Medical Dermatology",
+  tagline: "Advanced treatment for active acne and acne-prone skin",
+  heroImage: "/images/treatments/acne.jpg",
+  icon: "Sparkles",
+  overview:
+    "Comprehensive acne treatment focused on reducing active breakouts, preventing recurrence, and improving overall skin health.",
+
+  symptoms: [
+    "Pimples and breakouts",
+    "Blackheads and whiteheads",
+    "Oily skin",
+    "Acne scars and marks"
+  ],
+
+  causes: [
+    "Hormonal changes",
+    "Excess oil production",
+    "Blocked pores",
+    "Bacterial growth"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Skin Assessment",
+      description: "Detailed examination of acne severity and skin type."
+    },
+    {
+      step: "02",
+      title: "Treatment Planning",
+      description: "Personalized treatment plan based on acne condition."
+    },
+    {
+      step: "03",
+      title: "Procedure",
+      description: "Medications, peels, lasers, or acne therapies are performed."
+    },
+    {
+      step: "04",
+      title: "Follow-up",
+      description: "Regular monitoring and skincare guidance."
+    }
+  ],
+
+  benefits: [
+    "Reduced acne breakouts",
+    "Improved skin texture",
+    "Prevention of acne scars",
+    "Healthier-looking skin"
+  ],
+
+  faqs: [
+    {
+      question: "How many sessions are required?",
+      answer: "The number of sessions depends on acne severity and response to treatment."
+    },
+    {
+      question: "Can acne scars be treated?",
+      answer: "Yes, acne scars can be improved using lasers, peels, and other procedures."
+    }
+  ],
+
+  duration: "30-45 Minutes",
+  sessions: "4-8 Sessions",
+  downtime: "Minimal",
+  featured: true,
+},
+
   {
-    slug: "pigmentation",
-    name: "Pigmentation Treatment",
-    shortName: "Pigmentation",
-    category: "Cosmetic Dermatology",
-    tagline: "Even out patchy, dull or discoloured skin",
-    heroImage: "/images/treatments/pigmentation.jpg",
-    icon: "Sun",
-    overview:
-      "Sun spots, post-acne marks and uneven tone respond well to a layered approach — medical-grade topicals, chemical peels and laser toning used in the right sequence for your skin type, so pigmentation fades without rebound darkening.",
-    symptoms: ["Brown or tan patches on the face, neck or hands", "Uneven skin tone that worsens with sun exposure", "Dark spots left behind after acne or injury"],
-    causes: ["UV exposure without adequate sunscreen", "Post-inflammatory response after acne or injury", "Hormonal shifts (pregnancy, contraceptives)", "Certain cosmetics or medications"],
-    process: [
-      { step: "01", title: "Pigment Mapping", description: "Wood's lamp examination identifies whether pigment sits in the epidermis, dermis, or both." },
-      { step: "02", title: "Prep Phase", description: "Topical depigmenting agents prepare the skin and reduce the risk of rebound pigmentation." },
-      { step: "03", title: "Procedure", description: "Q-switched laser toning or a customised peel targets pigment cells directly." },
-      { step: "04", title: "Maintenance", description: "Strict sun protection and maintenance topicals lock in results." },
-    ],
-    benefits: ["Noticeably more even skin tone", "Reduced appearance of sun and age spots", "Brighter overall complexion", "Non-surgical, walk-in walk-out procedure"],
-    faqs: [
-      { question: "Is pigmentation treatment permanent?", answer: "Results are long-lasting with daily sunscreen use; without sun protection, pigmentation can gradually return." },
-      { question: "How many sessions will I need?", answer: "Most patients need 4-6 laser toning sessions at 2-3 week intervals, depending on depth of pigment." },
-    ],
-    duration: "20-30 minutes",
-    sessions: "4-6 sessions",
-    downtime: "None, mild redness for a few hours",
-    featured: true,
-  },
+  slug: "pigmentation-treatment",
+  name: "Pigmentation Treatment",
+  shortName: "Pigmentation",
+  category: "Cosmetic Dermatology",
+  tagline: "Even skin tone and brighter complexion",
+  heroImage: "/images/treatments/pigmentation.jpg",
+  icon: "Sun",
+  overview:
+    "Treatment options designed to reduce pigmentation, dark spots, tanning, and uneven skin tone.",
+
+  symptoms: [
+    "Dark spots and patches on the skin",
+    "Uneven skin tone",
+    "Sun-induced tanning",
+    "Post-acne pigmentation marks"
+  ],
+
+  causes: [
+    "Excess sun exposure",
+    "Hormonal changes",
+    "Post-inflammatory pigmentation",
+    "Age-related skin changes"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Skin Assessment",
+      description: "Detailed evaluation of pigmentation type and severity."
+    },
+    {
+      step: "02",
+      title: "Treatment Planning",
+      description: "Customized treatment plan based on skin type and condition."
+    },
+    {
+      step: "03",
+      title: "Procedure",
+      description: "Chemical peels, laser therapy, or medical treatments are performed."
+    },
+    {
+      step: "04",
+      title: "Follow-up Care",
+      description: "Sun protection and skincare guidance for long-lasting results."
+    }
+  ],
+
+  benefits: [
+    "Reduced pigmentation and dark spots",
+    "More even skin tone",
+    "Brighter complexion",
+    "Improved skin texture"
+  ],
+
+  faqs: [
+    {
+      question: "How many sessions are required?",
+      answer: "Most patients require 4-6 sessions depending on the severity of pigmentation."
+    },
+    {
+      question: "Is there any downtime?",
+      answer: "Most pigmentation treatments have little to no downtime."
+    }
+  ],
+
+  duration: "20-30 Minutes",
+  sessions: "4-6 Sessions",
+  downtime: "None",
+  featured: true,
+},
+
   {
-    slug: "melasma",
-    name: "Melasma Treatment",
-    shortName: "Melasma",
-    category: "Medical Dermatology",
-    tagline: "Targeted care for stubborn hormonal pigmentation",
-    heroImage: "/images/treatments/melasma.jpg",
-    icon: "CircleDot",
-    overview:
-      "Melasma is a chronic, hormone-driven pigmentation disorder that needs a gentler, more disciplined protocol than ordinary sun spots. Dr. Patil uses low-fluence laser settings, tranexamic acid and strict photoprotection to control melasma without triggering flare-ups.",
-    symptoms: ["Symmetrical brown-grey patches on cheeks, forehead or upper lip", "Patches that darken in summer and with sun exposure", "Melasma appearing or worsening during pregnancy"],
-    causes: ["Hormonal changes — pregnancy, contraceptive pills, thyroid disorders", "Chronic sun and heat exposure", "Genetic predisposition"],
-    process: [
-      { step: "01", title: "Trigger Assessment", description: "Hormonal and lifestyle triggers are reviewed since melasma management starts with cause control." },
-      { step: "02", title: "Topical Protocol", description: "A carefully sequenced combination cream is started to avoid irritation-triggered flares." },
-      { step: "03", title: "Low-Fluence Laser / Oral Therapy", description: "Gentle toning sessions or oral tranexamic acid are added for resistant cases." },
-      { step: "04", title: "Lifelong Maintenance", description: "Broad-spectrum sunscreen and periodic touch-ups keep melasma in remission." },
-    ],
-    benefits: ["Visible lightening of patches over 8-12 weeks", "Reduced frequency of flare-ups", "Protocol safe for long-term, repeated use"],
-    faqs: [
-      { question: "Can melasma be cured completely?", answer: "Melasma is a manageable, chronic condition. With consistent sun protection and maintenance therapy, it can stay in long-term remission." },
-      { question: "Is it safe to treat melasma during pregnancy?", answer: "Most active treatments are paused during pregnancy; Dr. Patil will recommend safe skincare and resume active therapy postpartum." },
-    ],
-    duration: "20-30 minutes",
-    sessions: "6-10 sessions + ongoing maintenance",
-    downtime: "None",
-  },
+  slug: "chemical-peel",
+  name: "Chemical Peel",
+  shortName: "Chemical Peel",
+  category: "Cosmetic Dermatology",
+  tagline: "Reveal smoother and healthier skin",
+  heroImage: "/images/treatments/chemical-peel.jpg",
+  icon: "FlaskConical",
+  overview:
+    "Medical-grade chemical peels for acne, pigmentation, dullness, and skin rejuvenation.",
+
+  symptoms: [
+    "Dull and tired-looking skin",
+    "Uneven skin tone",
+    "Acne marks and pigmentation",
+    "Rough skin texture"
+  ],
+
+  causes: [
+    "Sun damage",
+    "Acne and post-acne marks",
+    "Dead skin buildup",
+    "Age-related skin changes"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Skin Analysis",
+      description: "Assessment of skin type and concerns."
+    },
+    {
+      step: "02",
+      title: "Peel Selection",
+      description: "Selection of the appropriate peel based on skin condition."
+    },
+    {
+      step: "03",
+      title: "Application",
+      description: "Controlled application of the chemical peel."
+    },
+    {
+      step: "04",
+      title: "Recovery",
+      description: "Post-treatment skincare and sun protection guidance."
+    }
+  ],
+
+  benefits: [
+    "Brighter complexion",
+    "Reduced pigmentation",
+    "Improved skin texture",
+    "Healthier and rejuvenated skin"
+  ],
+
+  faqs: [
+    {
+      question: "Is chemical peeling painful?",
+      answer: "Most patients experience only mild tingling or burning during the procedure."
+    },
+    {
+      question: "How many sessions are required?",
+      answer: "Usually 4-6 sessions are recommended for optimal results."
+    }
+  ],
+
+  duration: "20-30 Minutes",
+  sessions: "4-6 Sessions",
+  downtime: "1-5 Days",
+},
+
   {
-    slug: "hair-loss",
-    name: "Hair Loss Treatment",
-    shortName: "Hair Loss",
-    category: "Hair & Scalp",
-    tagline: "Diagnose the cause, not just treat the symptom",
-    heroImage: "/images/treatments/hair-loss.jpg",
-    icon: "Wind",
-    overview:
-      "From androgenetic alopecia to sudden shedding after illness, hair loss has many causes. Dr. Patil uses trichoscopy to pinpoint the exact type before recommending medical therapy, PRP or growth-factor treatments.",
-    symptoms: ["Widening hair partition or receding hairline", "Excessive hair fall while combing or washing", "Patchy bald spots on the scalp"],
-    causes: ["Genetic androgenetic alopecia (male/female pattern)", "Nutritional deficiencies — iron, vitamin D, protein", "Thyroid or hormonal imbalance", "Stress-induced telogen effluvium"],
-    process: [
-      { step: "01", title: "Trichoscopy", description: "A digital scalp scan measures hair density, thickness and follicle health." },
-      { step: "02", title: "Blood Work", description: "Relevant tests rule out thyroid, iron or hormonal causes." },
-      { step: "03", title: "Medical Therapy", description: "Topical minoxidil, oral therapy or anti-androgens are prescribed based on findings." },
-      { step: "04", title: "PRP / GFC Boost", description: "Growth-factor injections are added to accelerate regrowth in thinning areas." },
-    ],
-    benefits: ["Reduced hair fall within 6-8 weeks", "Visible regrowth in thinning areas over 4-6 months", "A precise diagnosis instead of guesswork"],
-    faqs: [
-      { question: "Is hair loss treatment permanent?", answer: "Genetic hair loss requires ongoing maintenance therapy; nutritional or stress-related hair loss often resolves once the trigger is corrected." },
-      { question: "At what age can hair loss treatment start?", answer: "Treatment can safely begin as soon as thinning is noticed, typically from the late teens onward." },
-    ],
-    duration: "30 minutes (consultation + trichoscopy)",
-    sessions: "Ongoing, reviewed every 3 months",
-    downtime: "None",
-    featured: true,
-  },
+  slug: "prp-therapy",
+  name: "PRP Therapy",
+  shortName: "PRP",
+  category: "Hair Treatments",
+  tagline: "Natural hair and skin rejuvenation therapy",
+  heroImage: "/images/treatments/prp.jpg",
+  icon: "Droplet",
+  overview:
+    "Platelet Rich Plasma therapy used for hair loss treatment and skin rejuvenation.",
+
+  symptoms: [
+    "Hair thinning",
+    "Excessive hair fall",
+    "Reduced hair density",
+    "Dull and ageing skin"
+  ],
+
+  causes: [
+    "Genetic hair loss",
+    "Age-related changes",
+    "Stress-related hair fall",
+    "Reduced collagen production"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Blood Collection",
+      description: "A small amount of blood is collected from the patient."
+    },
+    {
+      step: "02",
+      title: "PRP Preparation",
+      description: "The blood is processed to extract platelet-rich plasma."
+    },
+    {
+      step: "03",
+      title: "Injection",
+      description: "PRP is injected into the scalp or treatment area."
+    },
+    {
+      step: "04",
+      title: "Follow-up",
+      description: "Regular sessions are scheduled for optimal results."
+    }
+  ],
+
+  benefits: [
+    "Improved hair growth",
+    "Increased hair density",
+    "Natural treatment using patient's own blood",
+    "Enhanced skin rejuvenation"
+  ],
+
+  faqs: [
+    {
+      question: "Is PRP safe?",
+      answer: "Yes, PRP uses your own blood, making it a safe and well-tolerated procedure."
+    },
+    {
+      question: "When will I see results?",
+      answer: "Visible improvement is usually seen after a few sessions over several months."
+    }
+  ],
+
+  duration: "45-60 Minutes",
+  sessions: "4-6 Sessions",
+  downtime: "1-2 Days",
+  featured: true,
+},
   {
-    slug: "prp-therapy",
-    name: "PRP Hair & Skin Therapy",
-    shortName: "PRP Therapy",
-    category: "Hair & Scalp",
-    tagline: "Your own blood platelets, put to work",
-    heroImage: "/images/treatments/prp.jpg",
-    icon: "Droplet",
-    overview:
-      "Platelet-Rich Plasma therapy concentrates growth factors from your own blood and reintroduces them into the scalp or face to stimulate collagen and follicle activity — a well-studied, minimally invasive option for hair thinning and early skin ageing.",
-    symptoms: ["Diffuse thinning not responding to topical treatment alone", "Dull, tired-looking skin wanting a natural boost"],
-    causes: ["Reduced follicle activity in androgenetic alopecia", "Age-related decline in collagen production"],
-    process: [
-      { step: "01", title: "Blood Draw", description: "A small sample of your blood is drawn, similar to a routine blood test." },
-      { step: "02", title: "Centrifugation", description: "The sample is spun to separate and concentrate the platelet-rich plasma." },
-      { step: "03", title: "Micro-injection", description: "PRP is injected into the scalp or face using fine needles after numbing." },
-      { step: "04", title: "Recovery", description: "You resume normal activity the same day with mild redness for 24-48 hours." },
-    ],
-    benefits: ["Uses your own biological material — minimal reaction risk", "Improves hair density and skin glow over successive sessions", "Complements medical hair-loss and anti-ageing protocols"],
-    faqs: [
-      { question: "Does PRP hurt?", answer: "A numbing cream is applied beforehand, so most patients describe it as mild pressure or pinprick discomfort." },
-      { question: "How many PRP sessions are needed?", answer: "A typical course is 4-6 sessions spaced 4 weeks apart, followed by maintenance every 6 months." },
-    ],
-    duration: "45-60 minutes",
-    sessions: "4-6 sessions",
-    downtime: "1-2 days mild redness",
-  },
+  slug: "gfc-therapy",
+  name: "GFC Therapy",
+  shortName: "GFC",
+  category: "Hair Treatments",
+  tagline: "Advanced growth factor treatment for hair restoration",
+  heroImage: "/images/treatments/gfc.jpg",
+  icon: "Activity",
+  overview:
+    "Growth Factor Concentrate (GFC) Therapy is an advanced regenerative treatment that uses concentrated growth factors derived from the patient's blood to stimulate hair follicles, reduce hair fall, and improve hair density.",
+
+  symptoms: [
+    "Hair thinning",
+    "Excessive hair fall",
+    "Reduced hair density",
+    "Early-stage baldness"
+  ],
+
+  causes: [
+    "Genetic hair loss",
+    "Hormonal imbalance",
+    "Stress-related hair fall",
+    "Poor scalp health"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Consultation",
+      description: "Assessment of hair loss pattern and scalp condition."
+    },
+    {
+      step: "02",
+      title: "Sample Collection",
+      description: "A small blood sample is collected from the patient."
+    },
+    {
+      step: "03",
+      title: "GFC Preparation",
+      description: "Growth factors are separated and concentrated using a specialized process."
+    },
+    {
+      step: "04",
+      title: "Application",
+      description: "The prepared GFC is injected into the scalp to stimulate hair follicles."
+    }
+  ],
+
+  benefits: [
+    "Reduces hair fall",
+    "Improves hair density",
+    "Stimulates dormant hair follicles",
+    "Safe and minimally invasive treatment"
+  ],
+
+  faqs: [
+    {
+      question: "How is GFC different from PRP?",
+      answer: "GFC contains highly concentrated growth factors and may provide more targeted follicle stimulation."
+    },
+    {
+      question: "How many sessions are needed?",
+      answer: "Most patients benefit from 3-6 sessions depending on the severity of hair loss."
+    }
+  ],
+
+  duration: "45 Minutes",
+  sessions: "3-6 Sessions",
+  downtime: "Minimal",
+},
   {
-    slug: "chemical-peel",
-    name: "Chemical Peel",
-    shortName: "Chemical Peel",
-    category: "Cosmetic Dermatology",
-    tagline: "Resurface dull, congested skin in one sitting",
-    heroImage: "/images/treatments/chemical-peel.jpg",
-    icon: "FlaskConical",
-    overview:
-      "Medical-grade chemical peels use controlled exfoliation to lift dead skin, fade pigmentation, and refine texture. Dr. Patil selects the peel strength and acid combination — glycolic, salicylic, TCA or Jessner's — to match your specific concern.",
-    symptoms: ["Dull, congested or rough-textured skin", "Open pores and mild acne scarring", "Uneven tone from sun damage"],
-    causes: ["Accumulated dead skin cells and sluggish cell turnover", "Sun damage and environmental exposure", "Post-acne pigmentation"],
-    process: [
-      { step: "01", title: "Skin Assessment", description: "Skin type and concern determine which acid and concentration is appropriate." },
-      { step: "02", title: "Cleansing & Priming", description: "Skin is degreased and prepped for even peel penetration." },
-      { step: "03", title: "Peel Application", description: "The peel solution is applied for a controlled duration and neutralised." },
-      { step: "04", title: "Post-Peel Care", description: "Soothing serum and sunscreen are applied; a home-care routine is provided." },
-    ],
-    benefits: ["Immediate improvement in skin brightness", "Reduced pore congestion and fine texture irregularities", "Enhances penetration of home-care actives"],
-    faqs: [
-      { question: "Will my skin peel visibly?", answer: "Superficial peels cause light flaking for 2-3 days; deeper peels may cause more visible peeling for up to a week." },
-      { question: "How often can I get a chemical peel?", answer: "Superficial peels can be repeated every 2-4 weeks; medium peels are usually spaced 4-6 weeks apart." },
-    ],
-    duration: "20-30 minutes",
-    sessions: "4-6 sessions for visible change",
-    downtime: "1-5 days depending on peel depth",
-  },
+  slug: "mesotherapy",
+  name: "Mesotherapy",
+  shortName: "Mesotherapy",
+  category: "Hair Treatments",
+  tagline: "Nourish hair follicles and scalp health",
+  heroImage: "/images/treatments/mesotherapy.jpg",
+  icon: "Syringe",
+  overview:
+    "Mesotherapy is a scalp treatment that delivers vitamins, minerals, amino acids, and other nutrients directly into the scalp to strengthen hair roots, reduce hair fall, and promote healthier hair growth.",
+
+  symptoms: [
+    "Hair thinning",
+    "Weak and brittle hair",
+    "Excessive hair shedding",
+    "Poor hair growth"
+  ],
+
+  causes: [
+    "Nutritional deficiencies",
+    "Stress",
+    "Hormonal changes",
+    "Poor scalp circulation"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Hair Assessment",
+      description: "Evaluation of hair and scalp condition."
+    },
+    {
+      step: "02",
+      title: "Treatment Planning",
+      description: "Selection of nutrients based on the patient's needs."
+    },
+    {
+      step: "03",
+      title: "Micro-Injections",
+      description: "Nutrients are delivered directly into the scalp using fine injections."
+    },
+    {
+      step: "04",
+      title: "Follow-up Sessions",
+      description: "Regular sessions help maintain and improve results."
+    }
+  ],
+
+  benefits: [
+    "Strengthens hair roots",
+    "Reduces hair fall",
+    "Improves scalp health",
+    "Promotes healthier hair growth"
+  ],
+
+  faqs: [
+    {
+      question: "Is mesotherapy painful?",
+      answer: "The procedure involves minimal discomfort and is generally well tolerated."
+    },
+    {
+      question: "How soon can I see results?",
+      answer: "Most patients notice improvement after a few sessions, with better results over time."
+    }
+  ],
+
+  duration: "30 Minutes",
+  sessions: "4-8 Sessions",
+  downtime: "Minimal",
+},
+
   {
-    slug: "laser-treatment",
-    name: "Laser Hair Reduction & Skin Laser",
-    shortName: "Laser Treatment",
-    category: "Laser & Surgery",
-    tagline: "Advanced laser systems for hair, tone and texture",
-    heroImage: "/images/treatments/laser.jpg",
-    icon: "Zap",
-    overview:
-      "The clinic's in-house diode and Q-switched laser systems handle everything from permanent hair reduction to pigmentation, scars and skin tightening — calibrated to Indian skin tones for safety and consistent results.",
-    symptoms: ["Unwanted body or facial hair regrowth after shaving/waxing", "Sun tan, pigmentation or uneven tone", "Visible acne scars or fine lines"],
-    causes: ["Genetic hair growth patterns and hormonal hair growth", "Cumulative sun exposure", "Natural collagen decline with age"],
-    process: [
-      { step: "01", title: "Skin Typing", description: "Fitzpatrick skin typing determines the safest, most effective laser settings." },
-      { step: "02", title: "Patch Test", description: "A small test spot confirms the skin's response before full treatment." },
-      { step: "03", title: "Laser Session", description: "The targeted area is treated with cooling to maximise comfort." },
-      { step: "04", title: "Aftercare", description: "Sunscreen and soothing gel protect treated skin post-session." },
-    ],
-    benefits: ["Long-term reduction in hair regrowth", "Improved tone, texture and mild tightening", "Quick sessions that fit into a lunch break"],
-    faqs: [
-      { question: "Is laser hair reduction permanent?", answer: "It significantly and permanently reduces hair density; a few fine hairs may need annual touch-ups due to hormonal cycles." },
-      { question: "Is laser safe for Indian/dusky skin?", answer: "Yes, the clinic's lasers are calibrated specifically for medium to dusky skin tones to minimise pigmentation risk." },
-    ],
-    duration: "15-60 minutes depending on area",
-    sessions: "6-8 sessions for hair reduction",
-    downtime: "None to minimal redness",
-    featured: true,
-  },
+  slug: "laser-hair-reduction",
+  name: "Laser Hair Reduction",
+  shortName: "Laser Hair",
+  category: "Laser Treatments",
+  tagline: "Long-term unwanted hair reduction",
+  heroImage: "/images/treatments/laser-hair.jpg",
+  icon: "Zap",
+  overview:
+    "Laser Hair Reduction is a safe and effective procedure that targets hair follicles to significantly reduce unwanted hair growth, leaving the skin smoother and reducing the need for frequent shaving or waxing.",
+
+  symptoms: [
+    "Excessive facial or body hair",
+    "Frequent need for shaving or waxing",
+    "Ingrown hairs",
+    "Skin irritation after hair removal"
+  ],
+
+  causes: [
+    "Genetic factors",
+    "Hormonal imbalance",
+    "PCOS-related hair growth",
+    "Naturally dense hair growth"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Consultation",
+      description: "Assessment of skin type, hair type, and treatment area."
+    },
+    {
+      step: "02",
+      title: "Preparation",
+      description: "The treatment area is cleaned and prepared."
+    },
+    {
+      step: "03",
+      title: "Laser Treatment",
+      description: "Laser energy targets hair follicles to reduce future growth."
+    },
+    {
+      step: "04",
+      title: "Aftercare",
+      description: "Post-treatment care instructions are provided."
+    }
+  ],
+
+  benefits: [
+    "Long-term hair reduction",
+    "Smooth skin",
+    "Reduced ingrown hairs",
+    "Quick and safe procedure"
+  ],
+
+  faqs: [
+    {
+      question: "How many sessions are required?",
+      answer: "Most patients require 6-8 sessions for optimal results."
+    },
+    {
+      question: "Is laser hair reduction permanent?",
+      answer: "It provides long-term hair reduction, though occasional maintenance sessions may be needed."
+    }
+  ],
+
+  duration: "20-60 Minutes",
+  sessions: "6-8 Sessions",
+  downtime: "None",
+  featured: true,
+},
+
+ {
+  slug: "tattoo-removal",
+  name: "Tattoo Removal",
+  shortName: "Tattoo Removal",
+  category: "Laser Treatments",
+  tagline: "Advanced laser tattoo removal solutions",
+  heroImage: "/images/treatments/tattoo-removal.jpg",
+  icon: "Eraser",
+  overview:
+    "Advanced laser technology is used to gradually break down tattoo pigments, helping fade and remove unwanted tattoos safely and effectively.",
+
+  symptoms: [
+    "Unwanted tattoo",
+    "Faded or distorted tattoo",
+    "Regret over tattoo design",
+    "Professional appearance concerns"
+  ],
+
+  causes: [
+    "Change in personal preference",
+    "Poor tattoo quality",
+    "Lifestyle changes",
+    "Career requirements"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Evaluation",
+      description: "Assessment of tattoo size, color, and depth."
+    },
+    {
+      step: "02",
+      title: "Treatment Planning",
+      description: "A customized laser treatment plan is created."
+    },
+    {
+      step: "03",
+      title: "Laser Session",
+      description: "Laser energy breaks tattoo pigment into smaller particles."
+    },
+    {
+      step: "04",
+      title: "Healing",
+      description: "The body naturally removes fragmented pigment over time."
+    }
+  ],
+
+  benefits: [
+    "Gradual tattoo fading",
+    "Safe treatment",
+    "Minimal scarring risk",
+    "Improved skin appearance"
+  ],
+
+  faqs: [
+    {
+      question: "Can all tattoo colors be removed?",
+      answer: "Most tattoo colors can be treated, though some may require additional sessions."
+    },
+    {
+      question: "How many sessions are needed?",
+      answer: "The number depends on tattoo size, depth, and colors used."
+    }
+  ],
+
+  duration: "30 Minutes",
+  sessions: "Multiple Sessions",
+  downtime: "Minimal",
+},
+
+ {
+  slug: "acne-scar-reduction",
+  name: "Acne Scar Reduction",
+  shortName: "Acne Scars",
+  category: "Laser Treatments",
+  tagline: "Improve skin texture and reduce acne scars",
+  heroImage: "/images/treatments/acne-scar.jpg",
+  icon: "ScanFace",
+  overview:
+    "Combination treatments including lasers, microneedling, and other advanced procedures help reduce acne scars and improve overall skin texture.",
+
+  symptoms: [
+    "Pitted acne scars",
+    "Uneven skin texture",
+    "Post-acne marks",
+    "Visible facial scarring"
+  ],
+
+  causes: [
+    "Severe acne",
+    "Delayed acne treatment",
+    "Inflammatory skin damage",
+    "Improper acne picking"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Scar Assessment",
+      description: "Evaluation of scar type and severity."
+    },
+    {
+      step: "02",
+      title: "Treatment Planning",
+      description: "Selection of the most suitable scar reduction procedure."
+    },
+    {
+      step: "03",
+      title: "Procedure",
+      description: "Laser therapy, microneedling, or combination treatments are performed."
+    },
+    {
+      step: "04",
+      title: "Follow-up",
+      description: "Progress is monitored through multiple sessions."
+    }
+  ],
+
+  benefits: [
+    "Reduced scar visibility",
+    "Improved skin texture",
+    "Smoother skin appearance",
+    "Boosted confidence"
+  ],
+
+  faqs: [
+    {
+      question: "Can acne scars be completely removed?",
+      answer: "Most scars can be significantly improved, though complete removal may not always be possible."
+    },
+    {
+      question: "How many sessions are required?",
+      answer: "Usually 4-8 sessions depending on scar severity."
+    }
+  ],
+
+  duration: "30-60 Minutes",
+  sessions: "4-8 Sessions",
+  downtime: "Minimal",
+},
+
+ {
+  slug: "hair-transplant",
+  name: "Hair Transplant",
+  shortName: "Hair Transplant",
+  category: "Hair Treatments",
+  tagline: "Permanent solution for hair loss",
+  heroImage: "/images/treatments/hair-transplant.jpg",
+  icon: "Scissors",
+  overview:
+    "Hair Transplant is an advanced hair restoration procedure that relocates healthy hair follicles to areas affected by hair loss, providing natural-looking and long-lasting results.",
+
+  symptoms: [
+    "Receding hairline",
+    "Thinning hair",
+    "Male pattern baldness",
+    "Patchy hair loss"
+  ],
+
+  causes: [
+    "Genetic hair loss",
+    "Hormonal factors",
+    "Age-related hair thinning",
+    "Certain scalp conditions"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Consultation",
+      description: "Assessment of hair loss pattern and donor area."
+    },
+    {
+      step: "02",
+      title: "Planning",
+      description: "Designing a natural hairline and transplant strategy."
+    },
+    {
+      step: "03",
+      title: "Transplant Procedure",
+      description: "Hair follicles are extracted and implanted into affected areas."
+    },
+    {
+      step: "04",
+      title: "Recovery",
+      description: "Post-procedure care and follow-up appointments."
+    }
+  ],
+
+  benefits: [
+    "Natural-looking results",
+    "Permanent hair restoration",
+    "Improved appearance",
+    "Enhanced confidence"
+  ],
+
+  faqs: [
+    {
+      question: "When will new hair start growing?",
+      answer: "New growth usually begins within 3-4 months, with full results developing over time."
+    },
+    {
+      question: "Is hair transplant permanent?",
+      answer: "Yes, transplanted hair follicles are generally permanent and continue to grow naturally."
+    }
+  ],
+
+  duration: "4-8 Hours",
+  sessions: "Single Procedure",
+  downtime: "7-10 Days",
+  featured: true,
+},
   {
-    slug: "vitiligo",
-    name: "Vitiligo Treatment",
-    shortName: "Vitiligo",
-    category: "Medical Dermatology",
-    tagline: "Evidence-based repigmentation therapy",
-    heroImage: "/images/treatments/vitiligo.jpg",
-    icon: "CircleDashed",
-    overview:
-      "Vitiligo causes the skin to lose pigment in patches due to autoimmune destruction of melanocytes. Dr. Patil's protocol combines targeted phototherapy, topical immunomodulators and, where suitable, melanocyte transplant surgery to restore pigment.",
-    symptoms: ["White, well-defined patches on skin", "Premature whitening of hair in affected areas", "Patches that may slowly spread over time"],
-    causes: ["Autoimmune destruction of melanocytes", "Genetic predisposition and family history", "Triggers such as stress or skin trauma (Koebner phenomenon)"],
-    process: [
-      { step: "01", title: "Diagnosis & Staging", description: "Wood's lamp examination confirms diagnosis and maps the extent of depigmentation." },
-      { step: "02", title: "Medical Therapy", description: "Topical steroids, calcineurin inhibitors or oral therapy are started to halt spread." },
-      { step: "03", title: "Targeted Phototherapy", description: "Excimer light or NB-UVB is used on stable patches to stimulate repigmentation." },
-      { step: "04", title: "Surgical Option", description: "For stable, resistant patches, melanocyte transplant surgery is discussed as an option." },
-    ],
-    benefits: ["Halts progression of active vitiligo", "Gradual repigmentation in responsive patches", "Surgical options for long-standing stable patches"],
-    faqs: [
-      { question: "Is vitiligo curable?", answer: "Vitiligo is a manageable chronic condition. Many patients achieve significant repigmentation, though results vary by patch location and duration." },
-      { question: "How long does treatment take to show results?", answer: "Phototherapy typically needs 3-6 months of consistent sessions before visible repigmentation appears." },
-    ],
-    duration: "10-15 minutes per phototherapy session",
-    sessions: "Ongoing, 2-3 sessions/week for phototherapy",
-    downtime: "None",
-  },
+  slug: "vitiligo-surgery",
+  name: "Vitiligo Surgery",
+  shortName: "Vitiligo",
+  category: "Procedures & Surgeries",
+  tagline: "Surgical solutions for stable vitiligo patches",
+  heroImage: "/images/treatments/vitiligo.jpg",
+  icon: "CircleDashed",
+  overview:
+    "Advanced surgical procedures for selected patients with stable vitiligo to restore pigmentation and improve cosmetic appearance.",
+
+  symptoms: [
+    "Stable white patches on the skin",
+    "Long-standing vitiligo patches",
+    "Lack of response to medical treatment",
+    "Cosmetic concerns due to depigmentation"
+  ],
+
+  causes: [
+    "Autoimmune destruction of melanocytes",
+    "Genetic predisposition",
+    "Stable vitiligo resistant to medications",
+    "Loss of skin pigmentation"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Evaluation",
+      description: "Assessment of vitiligo stability and suitability for surgery."
+    },
+    {
+      step: "02",
+      title: "Planning",
+      description: "Selection of the most appropriate surgical technique."
+    },
+    {
+      step: "03",
+      title: "Procedure",
+      description: "Melanocyte transplantation or skin grafting is performed."
+    },
+    {
+      step: "04",
+      title: "Follow-up",
+      description: "Monitoring and supportive therapy for repigmentation."
+    }
+  ],
+
+  benefits: [
+    "Improved pigmentation",
+    "Better cosmetic appearance",
+    "Long-term results in stable cases",
+    "Enhanced confidence"
+  ],
+
+  faqs: [
+    {
+      question: "Who is suitable for vitiligo surgery?",
+      answer: "Patients with stable vitiligo who have not responded adequately to medical treatment."
+    },
+    {
+      question: "Is surgery a permanent solution?",
+      answer: "Results are generally long-lasting when performed in appropriately selected patients."
+    }
+  ],
+
+  duration: "Variable",
+  sessions: "Case Dependent",
+  downtime: "Minimal",
+  featured: true,
+},
+
+ {
+  slug: "warts-removal",
+  name: "Warts Removal",
+  shortName: "Warts",
+  category: "Procedures & Surgeries",
+  tagline: "Safe and effective wart removal",
+  heroImage: "/images/treatments/warts.jpg",
+  icon: "Target",
+  overview:
+    "Removal of common warts using modern dermatological procedures such as electrocautery, cryotherapy, or laser treatment.",
+
+  symptoms: [
+    "Raised skin growths",
+    "Rough skin lesions",
+    "Painful plantar warts",
+    "Spreading warts"
+  ],
+
+  causes: [
+    "Human Papillomavirus (HPV)",
+    "Direct skin contact",
+    "Weakened immunity",
+    "Minor skin injuries"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Assessment",
+      description: "Evaluation of wart type and location."
+    },
+    {
+      step: "02",
+      title: "Treatment Selection",
+      description: "Choosing cryotherapy, cautery, or laser removal."
+    },
+    {
+      step: "03",
+      title: "Removal",
+      description: "The wart is safely removed using the selected technique."
+    },
+    {
+      step: "04",
+      title: "Aftercare",
+      description: "Instructions are provided for proper healing."
+    }
+  ],
+
+  benefits: [
+    "Quick removal",
+    "Reduced spread of infection",
+    "Improved appearance",
+    "Minimal discomfort"
+  ],
+
+  faqs: [
+    {
+      question: "Can warts come back?",
+      answer: "Recurrence is possible, but proper treatment significantly reduces the risk."
+    },
+    {
+      question: "Is wart removal painful?",
+      answer: "Most procedures involve minimal discomfort and are well tolerated."
+    }
+  ],
+
+  duration: "15-30 Minutes",
+  sessions: "1-2 Sessions",
+  downtime: "3-7 Days",
+},
+
+ {
+  slug: "skin-tags-mole-removal",
+  name: "Skin Tags & Mole Removal",
+  shortName: "Mole Removal",
+  category: "Procedures & Surgeries",
+  tagline: "Quick removal of unwanted skin growths",
+  heroImage: "/images/treatments/mole-removal.jpg",
+  icon: "Circle",
+  overview:
+    "Safe removal of skin tags and moles using advanced dermatological procedures for cosmetic and medical indications.",
+
+  symptoms: [
+    "Skin tags",
+    "Raised moles",
+    "Changing skin lesions",
+    "Cosmetic concerns"
+  ],
+
+  causes: [
+    "Genetic factors",
+    "Skin friction",
+    "Age-related skin changes",
+    "Benign skin growths"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Examination",
+      description: "Assessment of the skin lesion."
+    },
+    {
+      step: "02",
+      title: "Procedure Planning",
+      description: "Selection of the safest removal method."
+    },
+    {
+      step: "03",
+      title: "Removal",
+      description: "The mole or skin tag is removed under local anesthesia if required."
+    },
+    {
+      step: "04",
+      title: "Healing",
+      description: "Post-procedure care instructions are provided."
+    }
+  ],
+
+  benefits: [
+    "Quick procedure",
+    "Improved appearance",
+    "Minimal scarring",
+    "Safe removal"
+  ],
+
+  faqs: [
+    {
+      question: "Will there be a scar?",
+      answer: "Most removals heal with minimal scarring when proper care is followed."
+    },
+    {
+      question: "Can removed moles return?",
+      answer: "Completely removed moles usually do not return."
+    }
+  ],
+
+  duration: "15-30 Minutes",
+  sessions: "Single Session",
+  downtime: "Minimal",
+},
   {
-    slug: "psoriasis",
-    name: "Psoriasis Treatment",
-    shortName: "Psoriasis",
-    category: "Medical Dermatology",
-    tagline: "Long-term control for a chronic autoimmune condition",
-    heroImage: "/images/treatments/psoriasis.jpg",
-    icon: "Layers",
-    overview:
-      "Psoriasis needs a long-term management plan rather than a one-time fix. Dr. Patil combines topical therapy, phototherapy and, for moderate-to-severe cases, systemic or biologic treatment to keep flares under control.",
-    symptoms: ["Thick, silvery-scaled red plaques, often on elbows, knees or scalp", "Itching, burning or soreness at plaque sites", "Nail pitting or thickening"],
-    causes: ["Autoimmune-driven rapid skin cell turnover", "Genetic predisposition", "Triggers — infection, stress, certain medications, cold weather"],
-    process: [
-      { step: "01", title: "Severity Assessment", description: "Body surface area and quality-of-life impact are assessed to grade severity." },
-      { step: "02", title: "Topical / Phototherapy", description: "Mild-to-moderate cases are managed with topical agents and NB-UVB phototherapy." },
-      { step: "03", title: "Systemic Therapy", description: "Moderate-to-severe cases may need oral or biologic systemic treatment." },
-      { step: "04", title: "Flare Monitoring", description: "Regular follow-ups track response and adjust the plan as seasons or triggers change." },
-    ],
-    benefits: ["Significant reduction in plaque thickness and redness", "Fewer and shorter flare-ups", "Improved comfort and confidence"],
-    faqs: [
-      { question: "Is psoriasis contagious?", answer: "No. Psoriasis is an autoimmune condition and cannot spread from person to person." },
-      { question: "Can psoriasis be permanently cured?", answer: "There is no permanent cure, but with the right treatment plan, most patients achieve long, stable periods of clear or near-clear skin." },
-    ],
-    duration: "Varies by treatment modality",
-    sessions: "Ongoing management",
-    downtime: "None",
-  },
+  slug: "nail-surgery",
+  name: "Nail Surgery",
+  shortName: "Nail Surgery",
+  category: "Procedures & Surgeries",
+  tagline: "Expert treatment for nail conditions",
+  heroImage: "/images/treatments/nail-surgery.jpg",
+  icon: "Shield",
+  overview:
+    "Minor nail surgical procedures performed for ingrown toenails, nail deformities, and other nail disorders.",
+
+  symptoms: [
+    "Painful ingrown nails",
+    "Recurring nail infections",
+    "Nail deformities",
+    "Swelling around the nail"
+  ],
+
+  causes: [
+    "Improper nail trimming",
+    "Nail trauma",
+    "Genetic predisposition",
+    "Chronic nail disorders"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Assessment",
+      description: "Evaluation of the nail condition."
+    },
+    {
+      step: "02",
+      title: "Anesthesia",
+      description: "Local anesthesia is administered."
+    },
+    {
+      step: "03",
+      title: "Procedure",
+      description: "The affected nail portion is treated or removed."
+    },
+    {
+      step: "04",
+      title: "Recovery",
+      description: "Dressing and follow-up care instructions are provided."
+    }
+  ],
+
+  benefits: [
+    "Pain relief",
+    "Prevention of recurrence",
+    "Improved nail health",
+    "Quick recovery"
+  ],
+
+  faqs: [
+    {
+      question: "Is nail surgery painful?",
+      answer: "Local anesthesia ensures minimal discomfort during the procedure."
+    },
+    {
+      question: "How long is recovery?",
+      answer: "Most patients recover within a few days to a couple of weeks."
+    }
+  ],
+
+  duration: "30 Minutes",
+  sessions: "Single Procedure",
+  downtime: "Few Days",
+},
+
   {
-    slug: "eczema",
-    name: "Eczema (Atopic Dermatitis) Care",
-    shortName: "Eczema",
-    category: "Medical Dermatology",
-    tagline: "Calm the itch, repair the skin barrier",
-    heroImage: "/images/treatments/eczema.jpg",
-    icon: "Heart",
-    overview:
-      "Eczema is a barrier-function disorder that causes chronic dry, itchy, inflamed skin. Treatment focuses on repairing the skin barrier, calming inflammation and identifying individual flare triggers, especially important for children.",
-    symptoms: ["Dry, intensely itchy patches of skin", "Red, inflamed or thickened skin from scratching", "Flares triggered by weather, soaps or allergens"],
-    causes: ["Impaired skin barrier function", "Genetic predisposition to atopic conditions (asthma, allergies)", "Environmental triggers — dust, soaps, dry weather"],
-    process: [
-      { step: "01", title: "Trigger History", description: "Detailed history identifies flare triggers — soaps, fabrics, food or weather." },
-      { step: "02", title: "Barrier Repair", description: "Medical-grade emollients and gentle cleansers are prescribed as the foundation of care." },
-      { step: "03", title: "Anti-inflammatory Therapy", description: "Topical steroids or calcineurin inhibitors control active flares." },
-      { step: "04", title: "Long-Term Plan", description: "A maintenance skincare routine is built to reduce flare frequency." },
-    ],
-    benefits: ["Reduced itching and visible inflammation", "Fewer flare-ups over time", "Practical, sustainable home-care routine"],
-    faqs: [
-      { question: "Is eczema treatment safe for children?", answer: "Yes, Dr. Patil regularly treats paediatric eczema with age-appropriate, low-strength formulations." },
-      { question: "Will eczema go away permanently?", answer: "Many children outgrow eczema; in adults, it's managed as a chronic but controllable condition with the right skincare routine." },
-    ],
-    duration: "Consultation-based",
-    sessions: "Ongoing, reviewed periodically",
-    downtime: "None",
-  },
+  slug: "birthmark-removal",
+  name: "Birthmark Removal",
+  shortName: "Birthmark",
+  category: "Cosmetic Dermatology",
+  tagline: "Advanced treatment for unwanted birthmarks",
+  heroImage: "/images/treatments/birthmark.jpg",
+  icon: "Star",
+  overview:
+    "Advanced treatment options including lasers and dermatological procedures to reduce the appearance of birthmarks.",
+
+  symptoms: [
+    "Visible birthmarks",
+    "Pigmented skin patches",
+    "Vascular birthmarks",
+    "Cosmetic concerns"
+  ],
+
+  causes: [
+    "Congenital skin changes",
+    "Pigment cell abnormalities",
+    "Vascular abnormalities",
+    "Birth-related skin conditions"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Assessment",
+      description: "Evaluation of the birthmark type and depth."
+    },
+    {
+      step: "02",
+      title: "Treatment Planning",
+      description: "Selection of laser or procedural treatment."
+    },
+    {
+      step: "03",
+      title: "Procedure",
+      description: "The birthmark is treated using the selected method."
+    },
+    {
+      step: "04",
+      title: "Follow-up",
+      description: "Progress is monitored through follow-up visits."
+    }
+  ],
+
+  benefits: [
+    "Reduced visibility of birthmarks",
+    "Improved skin appearance",
+    "Safe treatment options",
+    "Enhanced confidence"
+  ],
+
+  faqs: [
+    {
+      question: "Can all birthmarks be removed?",
+      answer: "Treatment success depends on the type, size, and depth of the birthmark."
+    },
+    {
+      question: "How many sessions are needed?",
+      answer: "The number of sessions varies depending on the birthmark type."
+    }
+  ],
+
+  duration: "30 Minutes",
+  sessions: "Multiple Sessions",
+  downtime: "Minimal",
+},
+
   {
-    slug: "fungal-infection",
-    name: "Fungal Infection Treatment",
-    shortName: "Fungal Infection",
-    category: "Medical Dermatology",
-    tagline: "Fast, effective relief from resistant fungal infections",
-    heroImage: "/images/treatments/fungal.jpg",
-    icon: "ShieldAlert",
-    overview:
-      "India has seen a rise in stubborn, recurrent fungal infections resistant to over-the-counter creams. Dr. Patil confirms the diagnosis with a KOH test where needed and prescribes the correct oral/topical combination and duration to fully clear the infection.",
-    symptoms: ["Ring-shaped, itchy red rash (ringworm)", "Peeling or discoloured skin folds", "Infection that keeps recurring despite cream use"],
-    causes: ["Warm, humid climate and sweating", "Tight or shared clothing/towels", "Incomplete or incorrect prior treatment leading to resistance"],
-    process: [
-      { step: "01", title: "Confirm Diagnosis", description: "A KOH mount or clinical exam confirms fungal infection and rules out mimics." },
-      { step: "02", title: "Combination Therapy", description: "The correct oral antifungal and topical regimen is prescribed for full duration." },
-      { step: "03", title: "Hygiene Counselling", description: "Guidance on clothing, laundry and contact precautions prevents reinfection." },
-      { step: "04", title: "Follow-Up", description: "A review visit confirms complete clearance before stopping medication." },
-    ],
-    benefits: ["Faster clearance than self-medicated OTC creams", "Lower recurrence with correct full-course therapy", "Reduced spread to family members"],
-    faqs: [
-      { question: "Why does my fungal infection keep coming back?", answer: "Recurrence usually means the course was stopped too early or the fungus has become resistant — a supervised, full-duration protocol resolves this." },
-      { question: "Is fungal infection contagious?", answer: "Yes, it can spread through direct contact or shared clothing/towels, so hygiene precautions matter during treatment." },
-    ],
-    duration: "Consultation-based",
-    sessions: "2-4 week course, reviewed at completion",
-    downtime: "None",
-  },
-  {
-    slug: "skin-allergy",
-    name: "Skin Allergy Treatment",
-    shortName: "Skin Allergy",
-    category: "Medical Dermatology",
-    tagline: "Find the trigger, calm the reaction",
-    heroImage: "/images/treatments/allergy.jpg",
-    icon: "AlertCircle",
-    overview:
-      "Sudden rashes, hives or contact reactions are investigated systematically to identify the allergen — food, cosmetic, medication or environmental — rather than only suppressing symptoms.",
-    symptoms: ["Red, itchy welts or hives that come and go", "Localised rash after contact with a product or material", "Swelling of lips, eyelids or face"],
-    causes: ["Contact allergens — cosmetics, jewellery, detergents", "Food or drug allergies", "Environmental factors — pollen, dust, insect bites"],
-    process: [
-      { step: "01", title: "Detailed History", description: "Timing and exposure pattern are reviewed to narrow down likely allergens." },
-      { step: "02", title: "Symptom Control", description: "Antihistamines or short-course steroids relieve acute symptoms." },
-      { step: "03", title: "Allergen Identification", description: "Patch testing may be recommended for recurrent or unclear cases." },
-      { step: "04", title: "Avoidance Plan", description: "A clear avoidance and skincare plan reduces the chance of recurrence." },
-    ],
-    benefits: ["Fast relief from itching and swelling", "Identification of the actual trigger, not just symptom relief", "Reduced recurrence with an avoidance plan"],
-    faqs: [
-      { question: "When should I see a doctor for an allergy?", answer: "Seek immediate care if there is facial swelling or breathing difficulty; for recurring rashes, a dermatology consult helps identify the cause." },
-      { question: "Do I need allergy testing?", answer: "Patch or blood testing is recommended only for recurrent or unclear cases — many acute reactions resolve with treatment and avoidance alone." },
-    ],
-    duration: "20-30 minutes",
-    sessions: "1-2 visits, plus testing if needed",
-    downtime: "None",
-  },
-  {
-    slug: "nail-disorders",
-    name: "Nail Disorders",
-    shortName: "Nail Disorders",
-    category: "Medical Dermatology",
-    tagline: "Specialised care for fungal, ingrown and damaged nails",
-    heroImage: "/images/treatments/nails.jpg",
-    icon: "Hand",
-    overview:
-      "From fungal nail infections to painful ingrown toenails, nail disorders are treated with a mix of medical and minor procedural care to restore healthy nail growth and relieve pain.",
-    symptoms: ["Thickened, discoloured or brittle nails", "Painful, inflamed skin around an ingrown nail", "Nail lifting, pitting or ridging"],
-    causes: ["Fungal infection of the nail bed", "Improper nail trimming or tight footwear", "Trauma, psoriasis or underlying systemic conditions"],
-    process: [
-      { step: "01", title: "Nail Examination", description: "Clinical and, if needed, microscopic examination confirms the underlying cause." },
-      { step: "02", title: "Medical Therapy", description: "Oral or topical antifungals are prescribed for fungal nail disease." },
-      { step: "03", title: "Minor Procedure", description: "Partial or complete nail avulsion is performed under local anaesthesia for ingrown nails." },
-      { step: "04", title: "Aftercare", description: "Dressing guidance and footwear advice support healing and prevent recurrence." },
-    ],
-    benefits: ["Relief from pain and pressure", "Restoration of healthy nail growth over time", "Same-day minor procedures with local anaesthesia"],
-    faqs: [
-      { question: "How long does fungal nail treatment take?", answer: "Nails grow slowly, so full clearance can take 3-6 months of consistent oral or topical therapy." },
-      { question: "Is the ingrown nail procedure painful?", answer: "The area is fully numbed with local anaesthesia beforehand, so the procedure itself is not painful." },
-    ],
-    duration: "20-40 minutes",
-    sessions: "1-2 visits + medical course",
-    downtime: "1-3 days for minor procedures",
-  },
-  {
-    slug: "hair-transplant-consultation",
-    name: "Hair Transplant Consultation",
-    shortName: "Hair Transplant",
-    category: "Hair & Scalp",
-    tagline: "Honest evaluation before any surgical decision",
-    heroImage: "/images/treatments/hair-transplant.jpg",
-    icon: "Scissors",
-    overview:
-      "Not every case of hair loss needs surgery. Dr. Patil's consultation includes donor area assessment, hair density mapping and a candid discussion of whether medical therapy, PRP or transplantation (FUE) is the right path for you.",
-    symptoms: ["Advanced, stable pattern baldness", "Receded hairline not responding to medical therapy", "Sufficient donor density at the back/sides of the scalp"],
-    causes: ["Advanced androgenetic alopecia", "Scarring alopecia from injury or prior surgery"],
-    process: [
-      { step: "01", title: "Donor & Recipient Mapping", description: "Density and miniaturisation are assessed across donor and balding zones." },
-      { step: "02", title: "Candidacy Discussion", description: "Dr. Patil explains realistic expectations, graft estimates and alternatives." },
-      { step: "03", title: "FUE Planning", description: "If suitable, a follicular unit extraction plan and timeline are outlined." },
-      { step: "04", title: "Pre & Post-Op Guidance", description: "Detailed instructions are provided for the days before and after the procedure." },
-    ],
-    benefits: ["Clear, honest assessment of candidacy", "A realistic, individualised roadmap", "Access to combined medical + surgical planning under one doctor"],
-    faqs: [
-      { question: "Am I a good candidate for hair transplant?", answer: "Candidacy depends on donor density, extent of baldness and age — this is assessed in detail during the consultation." },
-      { question: "How long is recovery after FUE?", answer: "Most patients return to routine activity within 3-5 days, with full results visible over 8-12 months." },
-    ],
-    duration: "45-60 minutes",
-    sessions: "1 consultation, procedure scheduled separately",
-    downtime: "N/A (consultation only)",
-  },
-  {
-    slug: "cosmetic-dermatology",
-    name: "Cosmetic Dermatology",
-    shortName: "Cosmetic Dermatology",
-    category: "Cosmetic Dermatology",
-    tagline: "Refined, natural-looking aesthetic care",
-    heroImage: "/images/treatments/cosmetic.jpg",
-    icon: "Gem",
-    overview:
-      "From fine lines to facial contouring, the clinic's cosmetic dermatology services focus on subtle, natural-looking enhancement using injectables, lasers and skin-boosting procedures — never an overdone result.",
-    symptoms: ["Fine lines, volume loss or facial asymmetry", "Uneven skin texture wanting refinement", "Desire for a refreshed, natural look"],
-    causes: ["Natural collagen and volume loss with age", "Sun damage and lifestyle factors", "Individual facial anatomy and expression patterns"],
-    process: [
-      { step: "01", title: "Facial Assessment", description: "A detailed facial analysis identifies areas that will benefit most from treatment." },
-      { step: "02", title: "Plan Design", description: "A conservative, natural-first treatment plan is proposed." },
-      { step: "03", title: "Procedure", description: "Treatment is performed with precision technique and appropriate numbing." },
-      { step: "04", title: "Review", description: "A follow-up visit fine-tunes results if required." },
-    ],
-    benefits: ["Natural, refreshed appearance", "Minimal downtime procedures", "Individualised, conservative treatment philosophy"],
-    faqs: [
-      { question: "Will results look unnatural?", answer: "Dr. Patil's approach prioritises subtle, natural-looking enhancement rather than an overdone appearance." },
-      { question: "How long do cosmetic procedures last?", answer: "Duration varies by procedure — from several months for injectables to years for certain skin-tightening treatments." },
-    ],
-    duration: "30-60 minutes",
-    sessions: "Varies by procedure",
-    downtime: "None to a few days",
-  },
-  {
-    slug: "skin-rejuvenation",
-    name: "Skin Rejuvenation",
-    shortName: "Skin Rejuvenation",
-    category: "Cosmetic Dermatology",
-    tagline: "Restore radiance and even texture",
-    heroImage: "/images/treatments/rejuvenation.jpg",
-    icon: "Star",
-    overview:
-      "A combination of microneedling, peels and light-based therapy is used to boost collagen, refine pores and restore a healthy glow to tired, dull or sun-damaged skin.",
-    symptoms: ["Dull, tired-looking complexion", "Rough texture and visible pores", "Loss of the skin's natural radiance"],
-    causes: ["Sun exposure and pollution", "Natural ageing and slower cell turnover", "Dehydration and inadequate skincare"],
-    process: [
-      { step: "01", title: "Consultation", description: "Skin condition is assessed to design a rejuvenation protocol." },
-      { step: "02", title: "Microneedling / Peel", description: "Controlled micro-injury or exfoliation stimulates fresh collagen production." },
-      { step: "03", title: "Booster Serums", description: "Growth-factor or vitamin serums are infused during the session." },
-      { step: "04", title: "Home-Care Plan", description: "A daily routine is designed to sustain and build on in-clinic results." },
-    ],
-    benefits: ["Brighter, more even complexion", "Refined pores and smoother texture", "Cumulative improvement with each session"],
-    faqs: [
-      { question: "How soon will my skin look better?", answer: "A visible glow is often seen within a day or two, with texture improvements building over 4-6 sessions." },
-      { question: "Can rejuvenation treatments be combined?", answer: "Yes, Dr. Patil often layers microneedling, peels and laser toning across a treatment calendar for compounding results." },
-    ],
-    duration: "30-45 minutes",
-    sessions: "4-6 sessions",
-    downtime: "0-2 days redness",
-  },
-  {
-    slug: "anti-aging",
-    name: "Anti-Ageing Treatment",
-    shortName: "Anti-Aging",
-    category: "Cosmetic Dermatology",
-    tagline: "Slow the clock with proven, non-surgical care",
-    heroImage: "/images/treatments/anti-aging.jpg",
-    icon: "Clock",
-    overview:
-      "A structured anti-ageing programme addresses fine lines, sagging and volume loss using medical-grade actives, collagen-stimulating procedures and, where appropriate, injectable treatments.",
-    symptoms: ["Fine lines and wrinkles, especially around eyes and mouth", "Loss of facial firmness and volume", "Crepey or thinning skin texture"],
-    causes: ["Progressive collagen and elastin decline", "Cumulative UV exposure", "Repeated facial muscle movement over decades"],
-    process: [
-      { step: "01", title: "Skin Ageing Assessment", description: "Fine lines, laxity and volume loss are individually assessed." },
-      { step: "02", title: "Foundational Skincare", description: "Retinoids and antioxidant serums build a base for procedural results." },
-      { step: "03", title: "Procedural Treatment", description: "Microneedling, laser or injectables target specific concerns." },
-      { step: "04", title: "Maintenance Calendar", description: "A yearly maintenance schedule sustains results." },
-    ],
-    benefits: ["Softer fine lines and improved firmness", "More even, youthful-looking texture", "A plan that evolves as skin ages"],
-    faqs: [
-      { question: "At what age should anti-ageing treatment start?", answer: "Preventive skincare can start in the late twenties; procedural treatments are typically most effective from the mid-thirties onward." },
-      { question: "Are these treatments safe long-term?", answer: "Yes, when performed by a qualified dermatologist with appropriate spacing between sessions." },
-    ],
-    duration: "30-60 minutes",
-    sessions: "Ongoing programme",
-    downtime: "None to a few days",
-  },
-  {
-    slug: "warts-removal",
-    name: "Warts Removal",
-    shortName: "Warts Removal",
-    category: "Laser & Surgery",
-    tagline: "Quick, precise removal with minimal scarring",
-    heroImage: "/images/treatments/warts.jpg",
-    icon: "Target",
-    overview:
-      "Viral warts are removed using electrocautery, cryotherapy or laser ablation depending on size and location, chosen to minimise scarring, especially on visible areas like the face and hands.",
-    symptoms: ["Rough, raised skin-coloured or grey growths", "Growths that spread to nearby skin", "Warts on hands, feet or face causing discomfort"],
-    causes: ["HPV (human papillomavirus) infection", "Direct or indirect skin contact with the virus", "Weakened local skin barrier allowing entry"],
-    process: [
-      { step: "01", title: "Assessment", description: "Size, number and location determine the best removal method." },
-      { step: "02", title: "Numbing", description: "Local anaesthesia is applied for comfort during removal." },
-      { step: "03", title: "Removal", description: "Electrocautery, cryotherapy or laser is used to precisely remove the wart." },
-      { step: "04", title: "Wound Care", description: "Simple dressing instructions support quick, clean healing." },
-    ],
-    benefits: ["Fast, single-visit removal for most warts", "Minimised scarring with precision techniques", "Reduced risk of spread to other skin areas"],
-    faqs: [
-      { question: "Do warts come back after removal?", answer: "Because warts are viral, new ones can occasionally appear elsewhere; the treated site itself rarely recurs when fully cleared." },
-      { question: "Is wart removal painful?", answer: "Local anaesthesia keeps the procedure virtually painless; mild soreness may follow for a day or two." },
-    ],
-    duration: "15-30 minutes",
-    sessions: "1-2 sessions",
-    downtime: "3-7 days healing",
-  },
-  {
-    slug: "mole-removal",
-    name: "Mole Removal",
-    shortName: "Mole Removal",
-    category: "Laser & Surgery",
-    tagline: "Safe removal with careful clinical evaluation",
-    heroImage: "/images/treatments/mole.jpg",
-    icon: "Circle",
-    overview:
-      "Every mole is clinically evaluated before removal to rule out concerning features. Cosmetic or symptomatic moles are then removed via excision or laser ablation with attention to scar minimisation.",
-    symptoms: ["Raised or flat moles in cosmetically visible areas", "Moles that catch on clothing or jewellery", "A mole changing in size, shape or colour"],
-    causes: ["Naturally occurring melanocytic growths", "Sun exposure influencing new mole development", "Genetic predisposition to multiple moles"],
-    process: [
-      { step: "01", title: "Clinical Evaluation", description: "Dermoscopic examination checks for any features that need biopsy before cosmetic removal." },
-      { step: "02", title: "Numbing", description: "The area is numbed with local anaesthesia." },
-      { step: "03", title: "Removal", description: "Excision or laser ablation removes the mole with a focus on minimal scarring." },
-      { step: "04", title: "Follow-Up", description: "If sent for biopsy, results are reviewed at a follow-up visit." },
-    ],
-    benefits: ["Clinical safety-first approach before any cosmetic removal", "Quick, precise procedure", "Improved comfort and appearance"],
-    faqs: [
-      { question: "Will a changing mole always need a biopsy?", answer: "Not always, but any mole with changing size, colour, border irregularity or bleeding should be evaluated promptly — this is standard precaution." },
-      { question: "Does mole removal leave a scar?", answer: "A small mark may remain depending on mole size and depth; technique is chosen to minimise this as much as possible." },
-    ],
-    duration: "15-30 minutes",
-    sessions: "1 session (+ biopsy follow-up if needed)",
-    downtime: "5-10 days healing",
-  },
-  {
-    slug: "skin-infection",
-    name: "Skin Infection Treatment",
-    shortName: "Skin Infection",
-    category: "Medical Dermatology",
-    tagline: "Prompt care for bacterial and viral skin infections",
-    heroImage: "/images/treatments/skin-infection.jpg",
-    icon: "ShieldCheck",
-    overview:
-      "Bacterial, viral and other skin infections are diagnosed promptly and treated with appropriate antimicrobial therapy to prevent complications and spread, with same-day consultations for urgent cases.",
-    symptoms: ["Red, warm, swollen or painful skin", "Pus-filled boils or blisters", "Fever accompanying a skin infection"],
-    causes: ["Bacterial entry through cuts, insect bites or hair follicles", "Viral infections such as herpes or molluscum", "Weakened immunity or underlying skin conditions"],
-    process: [
-      { step: "01", title: "Urgent Assessment", description: "Same-day evaluation determines the type and severity of infection." },
-      { step: "02", title: "Targeted Therapy", description: "Appropriate oral or topical antimicrobial treatment is started immediately." },
-      { step: "03", title: "Drainage if Needed", description: "Abscesses or boils are drained under sterile conditions where necessary." },
-      { step: "04", title: "Follow-Up", description: "A review visit confirms resolution and prevents recurrence." },
-    ],
-    benefits: ["Fast symptom relief and infection control", "Reduced risk of complications or spread", "Same-day urgent appointments available"],
-    faqs: [
-      { question: "When is a skin infection an emergency?", answer: "Rapidly spreading redness, fever or severe pain warrants urgent same-day evaluation rather than waiting." },
-      { question: "How quickly does treatment work?", answer: "Most bacterial infections show improvement within 48-72 hours of starting the correct antimicrobial therapy." },
-    ],
-    duration: "20-30 minutes",
-    sessions: "1-2 visits + medical course",
-    downtime: "None",
-  },
+  slug: "skin-biopsy",
+  name: "Skin Biopsy",
+  shortName: "Skin Biopsy",
+  category: "Medical Dermatology",
+  tagline: "Accurate diagnosis of skin conditions",
+  heroImage: "/images/treatments/skin-biopsy.jpg",
+  icon: "Microscope",
+  overview:
+    "A diagnostic procedure used to obtain a small skin sample for laboratory examination and accurate diagnosis of skin disorders.",
+
+  symptoms: [
+    "Persistent skin rash",
+    "Suspicious skin lesions",
+    "Unexplained skin changes",
+    "Chronic skin disorders"
+  ],
+
+  causes: [
+    "Need for diagnostic confirmation",
+    "Uncertain skin condition",
+    "Abnormal skin growths",
+    "Chronic inflammatory skin diseases"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Consultation",
+      description: "Assessment and selection of biopsy site."
+    },
+    {
+      step: "02",
+      title: "Anesthesia",
+      description: "Local anesthesia is administered."
+    },
+    {
+      step: "03",
+      title: "Biopsy",
+      description: "A small skin sample is collected for analysis."
+    },
+    {
+      step: "04",
+      title: "Laboratory Testing",
+      description: "The sample is examined under a microscope."
+    }
+  ],
+
+  benefits: [
+    "Accurate diagnosis",
+    "Guides treatment planning",
+    "Quick outpatient procedure",
+    "Reliable laboratory analysis"
+  ],
+
+  faqs: [
+    {
+      question: "Is a skin biopsy painful?",
+      answer: "Local anesthesia is used, making the procedure comfortable."
+    },
+    {
+      question: "When are results available?",
+      answer: "Results are typically available within a few days to a couple of weeks."
+    }
+  ],
+
+  duration: "20 Minutes",
+  sessions: "Single Procedure",
+  downtime: "Minimal",
+},
+{
+  slug: "melasma-treatment",
+  name: "Melasma Treatment",
+  shortName: "Melasma",
+  category: "Medical Dermatology",
+  tagline: "Advanced solutions for stubborn facial pigmentation",
+  heroImage: "/images/treatments/melasma.jpg",
+  icon: "Sun",
+
+  overview:
+    "Comprehensive treatment for melasma using medical therapies, chemical peels, lasers, and customized skincare to reduce pigmentation and improve skin tone.",
+
+  symptoms: [
+    "Brown or gray facial patches",
+    "Uneven skin tone",
+    "Dark patches on cheeks",
+    "Pigmentation on forehead and upper lip"
+  ],
+
+  causes: [
+    "Sun exposure",
+    "Hormonal changes",
+    "Pregnancy",
+    "Genetic predisposition"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Skin Assessment",
+      description: "Detailed evaluation of melasma severity and skin type."
+    },
+    {
+      step: "02",
+      title: "Treatment Planning",
+      description: "Customized treatment plan based on pigmentation depth."
+    },
+    {
+      step: "03",
+      title: "Procedure",
+      description: "Medical treatment, peels, or laser therapy is performed."
+    },
+    {
+      step: "04",
+      title: "Maintenance",
+      description: "Sun protection and skincare guidance are provided."
+    }
+  ],
+
+  benefits: [
+    "Reduced pigmentation",
+    "Brighter complexion",
+    "Improved skin tone",
+    "Long-term management"
+  ],
+
+  faqs: [
+    {
+      question: "Can melasma be cured permanently?",
+      answer: "Melasma can be effectively controlled, but maintenance is important."
+    },
+    {
+      question: "Is sunscreen necessary?",
+      answer: "Yes, strict sun protection is essential for treatment success."
+    }
+  ],
+
+  duration: "30 Minutes",
+  sessions: "4-8 Sessions",
+  downtime: "Minimal"
+},
+{
+  slug: "keloid-treatment",
+  name: "Keloid Treatment",
+  shortName: "Keloids",
+  category: "Medical Dermatology",
+  tagline: "Advanced treatment for raised scars and keloids",
+  heroImage: "/images/treatments/keloid.jpg",
+  icon: "Shield",
+
+  overview:
+    "Specialized treatments to flatten keloids, reduce discomfort, and improve appearance using injections, lasers, and surgical procedures.",
+
+  symptoms: [
+    "Raised scar tissue",
+    "Itching or discomfort",
+    "Thick scar formation",
+    "Progressive scar enlargement"
+  ],
+
+  causes: [
+    "Skin injury",
+    "Surgery",
+    "Acne scars",
+    "Genetic tendency"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Assessment",
+      description: "Evaluation of scar type and severity."
+    },
+    {
+      step: "02",
+      title: "Treatment Planning",
+      description: "Selection of injections, laser, or surgery."
+    },
+    {
+      step: "03",
+      title: "Procedure",
+      description: "Targeted treatment is performed."
+    },
+    {
+      step: "04",
+      title: "Follow-up",
+      description: "Monitoring and prevention of recurrence."
+    }
+  ],
+
+  benefits: [
+    "Reduced scar thickness",
+    "Improved appearance",
+    "Less discomfort",
+    "Better skin texture"
+  ],
+
+  faqs: [
+    {
+      question: "Can keloids return?",
+      answer: "Recurrence is possible, but treatment reduces the risk."
+    },
+    {
+      question: "Are injections painful?",
+      answer: "Most patients tolerate them well with minimal discomfort."
+    }
+  ],
+
+  duration: "20-30 Minutes",
+  sessions: "Multiple Sessions",
+  downtime: "Minimal"
+},
+{
+  slug: "carbon-peel",
+  name: "Carbon Peel",
+  shortName: "Carbon Peel",
+  category: "Cosmetic Dermatology",
+  tagline: "Instant skin rejuvenation and glow",
+  heroImage: "/images/treatments/carbon-peel.jpg",
+  icon: "Sparkles",
+
+  overview:
+    "Laser Carbon Peel is a non-invasive treatment that deeply cleanses pores, improves skin texture, and enhances skin radiance.",
+
+  symptoms: [
+    "Oily skin",
+    "Open pores",
+    "Acne-prone skin",
+    "Dull complexion"
+  ],
+
+  causes: [
+    "Excess oil production",
+    "Environmental damage",
+    "Dead skin buildup",
+    "Acne-prone skin"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Carbon Application",
+      description: "Medical carbon lotion is applied."
+    },
+    {
+      step: "02",
+      title: "Laser Activation",
+      description: "Laser targets the carbon particles."
+    },
+    {
+      step: "03",
+      title: "Deep Cleansing",
+      description: "Dead skin and impurities are removed."
+    },
+    {
+      step: "04",
+      title: "Skin Refresh",
+      description: "Skin appears smoother and brighter."
+    }
+  ],
+
+  benefits: [
+    "Instant glow",
+    "Reduced oiliness",
+    "Smaller pores",
+    "Improved skin texture"
+  ],
+
+  faqs: [
+    {
+      question: "Is Carbon Peel painful?",
+      answer: "No, it is generally comfortable and well tolerated."
+    },
+    {
+      question: "When will results be visible?",
+      answer: "Results are noticeable immediately after treatment."
+    }
+  ],
+
+  duration: "30 Minutes",
+  sessions: "3-6 Sessions",
+  downtime: "None"
+},
+{
+  slug: "hollywood-laser-facial",
+  name: "Hollywood Laser Facial",
+  shortName: "Hollywood Facial",
+  category: "Cosmetic Dermatology",
+  tagline: "Celebrity-inspired skin glow treatment",
+  heroImage: "/images/treatments/hollywood-facial.jpg",
+  icon: "Stars",
+
+  overview:
+    "A laser-based skin rejuvenation procedure that enhances glow, improves skin texture, and reduces minor imperfections.",
+
+  symptoms: [
+    "Dull skin",
+    "Uneven skin tone",
+    "Open pores",
+    "Fine skin imperfections"
+  ],
+
+  causes: [
+    "Sun exposure",
+    "Ageing",
+    "Pollution",
+    "Skin fatigue"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Skin Preparation",
+      description: "The skin is cleansed and prepared."
+    },
+    {
+      step: "02",
+      title: "Laser Treatment",
+      description: "Laser energy stimulates skin rejuvenation."
+    },
+    {
+      step: "03",
+      title: "Cooling",
+      description: "Skin is soothed after treatment."
+    },
+    {
+      step: "04",
+      title: "Aftercare",
+      description: "Guidance for maintaining results."
+    }
+  ],
+
+  benefits: [
+    "Instant glow",
+    "Improved texture",
+    "Reduced pores",
+    "Brighter complexion"
+  ],
+
+  faqs: [
+    {
+      question: "Can I return to work immediately?",
+      answer: "Yes, there is usually no downtime."
+    },
+    {
+      question: "How long does the glow last?",
+      answer: "Results vary but can last several weeks with proper care."
+    }
+  ],
+
+  duration: "30 Minutes",
+  sessions: "Monthly",
+  downtime: "None"
+},
+{
+  slug: "traumatic-scar-treatment",
+  name: "Traumatic Scar Treatment",
+  shortName: "Traumatic Scars",
+  category: "Laser Treatments",
+  tagline: "Improve the appearance of injury-related scars",
+  heroImage: "/images/treatments/traumatic-scar.jpg",
+  icon: "ScanFace",
+
+  overview:
+    "Advanced scar reduction treatments including lasers, microneedling, and combination therapies for traumatic scars.",
+
+  symptoms: [
+    "Visible scars",
+    "Uneven skin texture",
+    "Discolored scar tissue",
+    "Raised or depressed scars"
+  ],
+
+  causes: [
+    "Accidents",
+    "Surgery",
+    "Burns",
+    "Skin injuries"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Scar Assessment",
+      description: "Evaluation of scar type and severity."
+    },
+    {
+      step: "02",
+      title: "Treatment Planning",
+      description: "Selection of suitable treatment modalities."
+    },
+    {
+      step: "03",
+      title: "Procedure",
+      description: "Laser or resurfacing treatment is performed."
+    },
+    {
+      step: "04",
+      title: "Follow-up",
+      description: "Monitoring and additional sessions if needed."
+    }
+  ],
+
+  benefits: [
+    "Reduced scar visibility",
+    "Improved texture",
+    "Better skin appearance",
+    "Enhanced confidence"
+  ],
+
+  faqs: [
+    {
+      question: "Can old scars be treated?",
+      answer: "Yes, even older scars can often be improved."
+    },
+    {
+      question: "How many sessions are required?",
+      answer: "The number varies depending on scar severity."
+    }
+  ],
+
+  duration: "30-60 Minutes",
+  sessions: "4-8 Sessions",
+  downtime: "Minimal"
+},
+{
+  slug: "skin-tags-removal",
+  name: "Skin Tags Removal",
+  shortName: "Skin Tags",
+  category: "Procedures & Surgeries",
+  tagline: "Quick and safe removal of unwanted skin tags",
+  heroImage: "/images/treatments/skin-tags.jpg",
+  icon: "Circle",
+
+  overview:
+    "Skin tag removal is a simple dermatological procedure used to safely remove benign skin growths that commonly develop on the neck, underarms, eyelids, and other friction-prone areas.",
+
+  symptoms: [
+    "Small hanging skin growths",
+    "Skin irritation due to friction",
+    "Cosmetic concerns",
+    "Discomfort from clothing or jewelry"
+  ],
+
+  causes: [
+    "Skin friction",
+    "Genetic predisposition",
+    "Weight gain",
+    "Hormonal changes"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Assessment",
+      description: "Evaluation of skin tags and treatment suitability."
+    },
+    {
+      step: "02",
+      title: "Preparation",
+      description: "Cleaning and preparation of the treatment area."
+    },
+    {
+      step: "03",
+      title: "Removal",
+      description: "Skin tags are removed using cautery, radiofrequency, or minor surgical techniques."
+    },
+    {
+      step: "04",
+      title: "Aftercare",
+      description: "Instructions are provided for proper healing."
+    }
+  ],
+
+  benefits: [
+    "Quick procedure",
+    "Improved appearance",
+    "Minimal discomfort",
+    "Little to no scarring"
+  ],
+
+  faqs: [
+    {
+      question: "Do skin tags grow back?",
+      answer: "Removed skin tags usually do not return, although new ones may develop elsewhere."
+    },
+    {
+      question: "Is removal painful?",
+      answer: "The procedure is generally comfortable with minimal discomfort."
+    }
+  ],
+
+  duration: "15-20 Minutes",
+  sessions: "Single Session",
+  downtime: "Minimal"
+},
+{
+  slug: "corn-removal",
+  name: "Corn Removal",
+  shortName: "Corn",
+  category: "Procedures & Surgeries",
+  tagline: "Relief from painful corns and pressure points",
+  heroImage: "/images/treatments/corn-removal.jpg",
+  icon: "Footprints",
+
+  overview:
+    "Corn removal treatments help eliminate thickened skin caused by repeated pressure or friction, providing pain relief and improved comfort while walking.",
+
+  symptoms: [
+    "Painful thickened skin",
+    "Hard skin over pressure points",
+    "Walking discomfort",
+    "Tender skin lesions"
+  ],
+
+  causes: [
+    "Tight footwear",
+    "Repeated friction",
+    "Abnormal foot pressure",
+    "Foot deformities"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Examination",
+      description: "Assessment of the corn and underlying cause."
+    },
+    {
+      step: "02",
+      title: "Treatment Planning",
+      description: "Selection of medical or procedural treatment."
+    },
+    {
+      step: "03",
+      title: "Removal",
+      description: "The corn is carefully removed."
+    },
+    {
+      step: "04",
+      title: "Prevention",
+      description: "Footwear and care recommendations are provided."
+    }
+  ],
+
+  benefits: [
+    "Pain relief",
+    "Improved mobility",
+    "Better foot comfort",
+    "Reduced recurrence risk"
+  ],
+
+  faqs: [
+    {
+      question: "Can corns come back?",
+      answer: "Recurrence can occur if the underlying pressure source is not corrected."
+    },
+    {
+      question: "Is corn removal painful?",
+      answer: "Most procedures involve minimal discomfort."
+    }
+  ],
+
+  duration: "20 Minutes",
+  sessions: "1-2 Sessions",
+  downtime: "Minimal"
+},
+{
+  slug: "electrocautery-treatment",
+  name: "Electrocautery Treatment",
+  shortName: "Electrocautery",
+  category: "Procedures & Surgeries",
+  tagline: "Precision removal of skin lesions using controlled heat",
+  heroImage: "/images/treatments/electrocautery.jpg",
+  icon: "Zap",
+
+  overview:
+    "Electrocautery uses controlled electrical energy to remove skin lesions such as warts, skin tags, moles, and other benign growths safely and effectively.",
+
+  symptoms: [
+    "Skin tags",
+    "Warts",
+    "Benign skin growths",
+    "Cosmetic skin concerns"
+  ],
+
+  causes: [
+    "Viral skin lesions",
+    "Benign skin growths",
+    "Skin aging",
+    "Friction-related lesions"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Assessment",
+      description: "Evaluation of the skin lesion."
+    },
+    {
+      step: "02",
+      title: "Anesthesia",
+      description: "Local anesthesia may be used if necessary."
+    },
+    {
+      step: "03",
+      title: "Electrocautery",
+      description: "The lesion is removed using controlled electrical heat."
+    },
+    {
+      step: "04",
+      title: "Healing",
+      description: "Post-procedure care instructions are provided."
+    }
+  ],
+
+  benefits: [
+    "Quick treatment",
+    "High precision",
+    "Minimal bleeding",
+    "Fast recovery"
+  ],
+
+  faqs: [
+    {
+      question: "Will there be a scar?",
+      answer: "Most lesions heal with minimal scarring when proper care is followed."
+    },
+    {
+      question: "Is electrocautery safe?",
+      answer: "Yes, it is a commonly used and safe dermatological procedure."
+    }
+  ],
+
+  duration: "15-30 Minutes",
+  sessions: "Single Session",
+  downtime: "3-7 Days"
+},
+{
+  slug: "radio-frequency-treatment",
+  name: "Radio Frequency Treatment",
+  shortName: "RF Treatment",
+  category: "Procedures & Surgeries",
+  tagline: "Advanced skin tightening and lesion removal technology",
+  heroImage: "/images/treatments/radio-frequency.jpg",
+  icon: "Radio",
+
+  overview:
+    "Radio Frequency (RF) Treatment uses controlled energy to tighten skin, stimulate collagen production, and remove selected skin lesions with precision and minimal downtime.",
+
+  symptoms: [
+    "Loose skin",
+    "Fine lines and wrinkles",
+    "Benign skin lesions",
+    "Skin texture concerns"
+  ],
+
+  causes: [
+    "Age-related collagen loss",
+    "Sun damage",
+    "Skin laxity",
+    "Benign skin growths"
+  ],
+
+  process: [
+    {
+      step: "01",
+      title: "Consultation",
+      description: "Assessment of treatment goals and skin condition."
+    },
+    {
+      step: "02",
+      title: "Preparation",
+      description: "The treatment area is cleaned and prepared."
+    },
+    {
+      step: "03",
+      title: "RF Procedure",
+      description: "Controlled radio frequency energy is delivered to the target area."
+    },
+    {
+      step: "04",
+      title: "Aftercare",
+      description: "Post-treatment skincare instructions are provided."
+    }
+  ],
+
+  benefits: [
+    "Skin tightening",
+    "Collagen stimulation",
+    "Minimal downtime",
+    "Improved skin texture"
+  ],
+
+  faqs: [
+    {
+      question: "Is RF treatment painful?",
+      answer: "Most patients experience only mild warmth during treatment."
+    },
+    {
+      question: "How many sessions are required?",
+      answer: "The number of sessions depends on the condition being treated and desired results."
+    }
+  ],
+
+  duration: "30-45 Minutes",
+  sessions: "3-6 Sessions",
+  downtime: "Minimal"
+},
 ];
 
 export const TREATMENT_CATEGORIES = [
   "Medical Dermatology",
   "Cosmetic Dermatology",
-  "Hair & Scalp",
-  "Laser & Surgery",
+  "Hair Treatments",
+  "Laser Treatments",
+  "Procedures & Surgeries",
 ] as const;
 
 export function getTreatmentBySlug(slug: string) {
@@ -565,8 +1797,17 @@ export function getFeaturedTreatments() {
 
 export function getRelatedTreatments(slug: string, count = 3) {
   const current = getTreatmentBySlug(slug);
+
   if (!current) return TREATMENTS.slice(0, count);
-  return TREATMENTS.filter((t) => t.slug !== slug && t.category === current.category).slice(0, count).concat(
-    TREATMENTS.filter((t) => t.slug !== slug && t.category !== current.category)
-  ).slice(0, count);
+
+  return TREATMENTS.filter(
+    (t) => t.slug !== slug && t.category === current.category
+  )
+    .slice(0, count)
+    .concat(
+      TREATMENTS.filter(
+        (t) => t.slug !== slug && t.category !== current.category
+      )
+    )
+    .slice(0, count);
 }

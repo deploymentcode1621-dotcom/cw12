@@ -16,13 +16,13 @@ export const SITE_CONFIG = {
   },
 
   contact: {
-    phonePrimary: "+91 73830 23924",
-    phonePrimaryRaw: "+917383023924",
+    phonePrimary: "+91 8275373964",
+    phonePrimaryRaw: "+918275373964",
     phoneLandline: "02382 251227",
     phoneLandlineRaw: "+912382251227",
     phoneSecondary: "+91 90497 79611",
     phoneSecondaryRaw: "+919049779611",
-    whatsapp: "917383023924",
+    whatsapp: "919766996651",
     email: "care@dranandpatilskinclinic.in",
   },
 
@@ -55,7 +55,7 @@ export const SITE_CONFIG = {
     facebook: "https://facebook.com/dranandpatilskinclinic",
     instagram: "https://instagram.com/dranandpatilskinclinic",
     youtube: "https://youtube.com/@dranandpatilskinclinic",
-    whatsapp: "https://wa.me/917383023924",
+    whatsapp: "https://wa.me/919766996651",
   },
 
   // stats: [
