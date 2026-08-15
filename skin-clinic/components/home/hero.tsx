@@ -46,7 +46,7 @@ export function Hero() {
       {/* Ambient background */}
       <div className="absolute inset-0">
         <Image
-          src="/images/gallery/laser-room.jpg"
+          src="/images/gallery/hero.png"
           alt="Inside Dr. Anand Patil Skin & Cosmetic Laser Clinic, Latur"
           fill
           priority
@@ -75,15 +75,16 @@ export function Hero() {
             </motion.div>
 
             <motion.h1
-              initial={{ opacity: 0, y: 24 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.1 }}
-              className="mt-6 text-[2.75rem] sm:text-6xl md:text-[4rem] font-display font-semibold leading-[1.03] tracking-tight text-white"
-            >
-              Healthy Skin.
-              <br />
-              <span className="text-gradient-clinic">Beautiful Confidence.</span>
-            </motion.h1>
+  initial={{ opacity: 0, y: 24 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.7, delay: 0.1 }}
+  className="mt-6 text-[2.75rem] sm:text-6xl md:text-[4rem] font-display font-semibold leading-[1.03] tracking-tight text-white"
+>
+  Healthy Skin.
+  <br />
+  <span className="text-gradient-clinic">Beautiful Confi</span>
+  <span className="text-[#E8C9A0]">dence.</span>
+</motion.h1>
 
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -96,6 +97,20 @@ export function Hero() {
               From acne and pigmentation to hair transplant and laser care, every plan starts
               with an accurate diagnosis.
             </motion.p>
+            <motion.div
+  initial={{ opacity: 0, y: 20 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.7, delay: 0.25 }}
+  className="mt-4 flex flex-wrap gap-3"
+>
+  <div className="rounded-full bg-white/10 px-4 py-2 text-sm text-white border border-white/10">
+    🕒 Clinic Hours: 11:00 AM – 6:00 PM
+  </div>
+
+  <div className="rounded-full bg-red-500/10 px-4 py-2 text-sm text-red-300 border border-red-500/20">
+    📅 Sunday: Holiday
+  </div>
+</motion.div>
 
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -178,11 +193,11 @@ export function Hero() {
             <div className="relative rounded-[2rem] glass-panel p-3 shadow-[var(--shadow-lifted)]">
               <div className="relative overflow-hidden rounded-[1.5rem]">
                 <Image
-                  src="/images/doctor/dr-anand-patil-portrait.jpg"
+                  src="/images/doctor/hero.jpg"
                   alt="Dr. Anand Patil, MD Dermatology, Latur"
                   width={560}
                   height={700}
-                  className="h-[560px] w-full object-cover"
+                 className="h-[560px] w-full object-cover object-center"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-ink)]/40 via-transparent to-transparent" />
               </div>

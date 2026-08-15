@@ -7,6 +7,7 @@ import { SectionHeader } from "@/components/ui/section-header";
 import { TreatmentVisual } from "@/components/ui/treatment-visual";
 import { Button } from "@/components/ui/button";
 import { TREATMENTS } from "@/data/treatments";
+import Image from "next/image";
 
 export function TreatmentsShowcase() {
   const featured = TREATMENTS.filter((t) => t.featured).concat(TREATMENTS.filter((t) => !t.featured)).slice(0, 8);
@@ -40,15 +41,41 @@ export function TreatmentsShowcase() {
                 href={`/treatments/${treatment.slug}`}
                 className="group flex flex-col overflow-hidden rounded-2xl bg-white border border-slate-100 hover:shadow-[var(--shadow-lifted)] hover:-translate-y-1 transition-all duration-300 h-full"
               >
-                <TreatmentVisual icon={treatment.icon} category={treatment.category} className="h-36" />
-                <div className="flex flex-1 flex-col p-6">
-                  <span className="text-[11px] font-semibold uppercase tracking-wider text-[var(--color-primary)]">{treatment.category}</span>
-                  <h3 className="mt-2 font-display font-semibold text-[var(--color-ink)] leading-snug">{treatment.shortName}</h3>
-                  <p className="mt-2 text-sm text-[var(--color-muted)] line-clamp-2 flex-1">{treatment.tagline}</p>
-                  <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-[var(--color-secondary)] group-hover:gap-2 transition-all">
-                    Learn more <ArrowUpRight className="h-3.5 w-3.5" />
-                  </span>
-                </div>
+                <div className="relative h-52 overflow-hidden">
+  <Image
+    src={`/images/treatments/${treatment.slug}.jpg`}
+    alt={treatment.name}
+    fill
+    className="object-cover transition-transform duration-700 group-hover:scale-110"
+  />
+
+  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+
+  <span className="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-sky-700 backdrop-blur">
+    {treatment.category}
+  </span>
+
+  <div className="absolute bottom-4 left-4 right-4">
+    <h3 className="text-xl font-bold text-white">
+      {treatment.shortName}
+    </h3>
+  </div>
+</div>
+                <div className="p-6 flex flex-col">
+  <p className="text-sm leading-relaxed text-slate-600 flex-1 line-clamp-3">
+    {treatment.tagline}
+  </p>
+
+  <div className="mt-6 flex items-center justify-between">
+    <span className="font-semibold text-sky-600">
+      Learn More
+    </span>
+
+    <div className="flex h-10 w-10 items-center justify-center rounded-full bg-sky-50 group-hover:bg-sky-600 transition-all">
+      <ArrowUpRight className="h-4 w-4 text-sky-600 group-hover:text-white" />
+    </div>
+  </div>
+</div>
               </Link>
             </motion.div>
           ))}

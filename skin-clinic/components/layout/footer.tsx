@@ -103,7 +103,32 @@ export function Footer() {
 
       <div className="border-t border-white/10">
         <div className="mx-auto max-w-7xl px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/50">
-          <p>© {new Date().getFullYear()} {SITE_CONFIG.name}. All rights reserved.</p>
+          <div className="flex flex-col sm:flex-row items-center gap-3">
+  <p>
+    © {new Date().getFullYear()} {SITE_CONFIG.name}. All rights reserved.
+  </p>
+
+  <div className="flex items-center gap-2 border-l border-white/20 pl-3">
+    <span>Designed & Developed by</span>
+
+    <Image
+      src="/images/cwxlogo.png"
+      alt="Codewinx IT Solutions"
+      width={24}
+      height={24}
+      className="rounded-sm"
+    />
+
+    <a
+      href="https://codewinx.com"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="font-medium text-white hover:text-[var(--color-primary)] transition-colors"
+    >
+      Codewinx IT Solutions
+    </a>
+  </div>
+</div>
           <div className="flex items-center gap-6">
             <Link href="/privacy-policy" className="hover:text-white">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-white">Terms of Service</Link>
